@@ -23,49 +23,6 @@ I'm an **ML/AI Engineer** who enjoys turning research ideas into working, produc
 
 ---
 
-### 🛠️ Tech Stack
-
-**Languages & Data**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/NoSQL-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white" />
-</p>
-
-**ML / DL Frameworks & Libraries**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-</p>
-
-**Core Competencies**
-- Exploratory Data Analysis (EDA) & Statistical Modeling
-- Deep Neural Networks — CNN, RNN, BERT
-- Natural Language Processing (NLP) & Large Language Models (LLMs)
-- LLM Fine-tuning & Prompt Engineering
-- Computer Vision (CV)
-- Generative AI & Retrieval-Augmented Generation (RAG)
-- Model Deployment & MLOps basics
-- Vector Databases (e.g. Qdrant)
-
-**Tools & Infra**
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-</p>
-
----
-
 ### 🚀 Featured Projects
 
 <table>
@@ -117,6 +74,67 @@ I'm an **ML/AI Engineer** who enjoys turning research ideas into working, produc
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanSingh0512&theme=react&hide_border=true" />
 </p>
+
+---
+
+### 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td><b>💻 Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🧠 ML / DL</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🤖 NLP & LLMs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+      <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+      <img src="https://img.shields.io/badge/BERT-8A2BE2?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/RAG-6A0DAD?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/LLM%20Fine--tuning-9146FF?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>👁️ Computer Vision</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/CNN-FF6F61?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/RNN-FF6F61?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🔧 MLOps / Cloud</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>📊 Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/EDA-3776AB?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Statistical%20Modeling-3776AB?style=for-the-badge" />
+    </td>
+  </tr>
+</table>
 
 ---
 
