@@ -64,16 +64,13 @@ I'm an **ML/AI Engineer** who enjoys turning research ideas into working, produc
 
 ---
 
-### 📊 GitHub Stats
+### 📂 All Projects
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmanSingh0512&show_icons=true&theme=react&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanSingh0512&layout=compact&theme=react&hide_border=true" />
-</p>
+**🔎 LLM Systems & RAG**
+- [Agentic-Rag-Qdrant](https://github.com/AmanSingh0512/Agentic-Rag-Qdrant) — Durable, event-driven RAG system for PDFs; built on Inngest so ingestion and query jobs auto-retry and stay resilient to failure.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanSingh0512&theme=react&hide_border=true" />
-</p>
+**📈 Applied ML & Trading**
+- [Algorithmic-Trading-AI](https://github.com/AmanSingh0512/Algorithmic-Trading-Ai) — AI-powered intraday trading assistant combining real-time news sentiment with TimeGPT forecasting to generate BUY/SELL/HOLD signals.
 
 ---
 
@@ -135,6 +132,19 @@ I'm an **ML/AI Engineer** who enjoys turning research ideas into working, produc
     </td>
   </tr>
 </table>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmanSingh0512&show_icons=true&theme=react&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanSingh0512&layout=compact&theme=react&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanSingh0512&theme=react&hide_border=true" />
+</p>
 
 ---
 
