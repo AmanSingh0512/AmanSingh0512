@@ -138,8 +138,8 @@ I'm an **ML/AI Engineer** who enjoys turning research ideas into working, produc
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmanSingh0512&show_icons=true&theme=react&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanSingh0512&layout=compact&theme=react&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.jstrieb.workers.dev/api?username=AmanSingh0512&show_icons=true&theme=react&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.jstrieb.workers.dev/api/top-langs/?username=AmanSingh0512&layout=compact&theme=react&hide_border=true" />
 </p>
 
 <p align="center">
