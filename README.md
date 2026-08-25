@@ -143,7 +143,7 @@ I'm an **ML/AI Engineer** who enjoys turning research ideas into working, produc
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanSingh0512&theme=react&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=AmanSingh0512&theme=react&hide_border=true" />
 </p>
 
 ---
